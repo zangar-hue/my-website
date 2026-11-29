@@ -1,0 +1,63 @@
+<div class="name">Жаным, ❤️</div>
+
+ <p>
+   Біздің бірге жүргенімізге 10 ай толуына орай,
+   сені ерекше бір кездесуге шақырғым келеді.
+ </p>
+
+ <p>
+   Осы уақыт ішінде бірге өткізген әр күніміз,
+   күлкіміз бен естеліктеріміз мен үшін өте қымбат.
+   Алда әлі талай әдемі сәттеріміз көп болсын.
+ </p>
+
+ <p>
+   Сол себепті сені 2 желтоқсан күні
+   бірге киноға барып, керемет уақыт өткізуге шақырамын.
+ </p>
+
+ <p>
+   Сенен керегі тек керемет көңіл күй,
+   әдемі образ және өзіңнің сүйкімді күлкің. 🥹
+ </p>
+
+ <p>
+   Тестіңнен кейін сені көлікпен өзім барып алып кетемін.
+   Қалғанын маған қалдыр. ❤️
+ </p>
+
+ <div class="date-box">
+   <div class="small-title">OUR SPECIAL DATE</div>
+   <div class="date">02.12.2026</div>
+   <h3>14:00</h3>
+   <p>Кино • Екеуміз • Әдемі естеліктер</p>
+ </div>
+
+ <h3>Біздің естеліктеріміз 📸</h3>
+
+ <div class="gallery">
+   <div class="photo">
+     <img src="photos/photo1.jpg" alt="Біздің естелік 1">
+   </div>
+   <div class="photo">
+     <img src="photos/photo2.jpg" alt="Біздің естелік 2">
+   </div>
+   <div class="photo">
+     <img src="photos/photo3.jpg" alt="Біздің естелік 3">
+   </div>
+   <div class="photo">
+     <img src="photos/photo4.jpg" alt="Біздің естелік 4">
+   </div>
+ </div>
+
+ <h2 style="color:#c75f8b">
+   Менімен киноға барасың ба? 💗
+ </h2>
+
+ <button class="btn" onclick="yesAnswer()">
+   Иә, әрине! ❤️
+ </button>
+
+ <button class="btn btn-light" onclick="thinkAnswer()">
+   Ойланып көрейін 🌸
+ </button>
